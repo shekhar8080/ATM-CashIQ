@@ -38,3 +38,6 @@ git branch -M main
 git add .
 git commit -m "Initial ATM-CashIQ project setup"
 
+#connect GitHub repository to local project
+git remote add origin https://github.com/shekhar8080/ATM-CashIQ.git
+git push -u origin main
