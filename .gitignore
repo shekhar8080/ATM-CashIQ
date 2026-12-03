@@ -8,3 +8,39 @@ logs/
 warranty_data_folder/
 test*.py
 test
+tests/
+github_error_log.txt
+.env.example
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated data
+data/raw/*
+data/processed/*
+data/predictions/*
+
+# Trained models
+models/*.pkl
+models/*.joblib
+
+# Logs
+logs/
+*.log
+
+# Testing
+.pytest_cache/
+
+# IDE
+.vscode/
