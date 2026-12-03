@@ -38,15 +38,11 @@ def test_connection():
 
         with engine.connect() as connection:
 
-            result = connection.execute(
-                text("SELECT DATABASE()")
-            )
+            result = connection.execute(text("SELECT DATABASE()"))
 
             database_name = result.scalar()
 
-            logger.success(
-                f"Connected to database: {database_name}"
-            )
+            logger.success(f"Connected to database: {database_name}")
 
         return True
 
