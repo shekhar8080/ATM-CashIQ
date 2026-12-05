@@ -21,3 +21,7 @@ DATA_START_DATE = os.getenv("DATA_START_DATE", "2023-12-01")
 DATA_END_DATE = os.getenv("DATA_END_DATE", "2026-11-30")
 
 FORECAST_HORIZON = int(os.getenv("FORECAST_HORIZON", "7"))
+
+ETL_BATCH_SIZE = int(os.getenv("ETL_BATCH_SIZE", "5000"))
+
+ETL_PIPELINE_NAME = os.getenv("ETL_PIPELINE_NAME","atm_historical_data_etl")

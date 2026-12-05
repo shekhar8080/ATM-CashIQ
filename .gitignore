@@ -1,14 +1,14 @@
-.env
-.venv/
-venv/
-__pycache__/
-*.pyc
-logs/
-*.log
-warranty_data_folder/
-test*.py
-test
-tests/
+# .env
+# .venv/
+# venv/
+# __pycache__/
+# *.pyc
+# logs/
+# *.log
+# warranty_data_folder/
+# test*.py
+# test
+# tests/
 github_error_log.txt
 .env.example
 
