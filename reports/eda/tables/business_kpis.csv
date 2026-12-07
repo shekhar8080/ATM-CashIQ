@@ -1,0 +1,2 @@
+total_atms,total_atm_days,total_transactions,total_demand,total_withdrawal,total_unmet_demand,avg_daily_demand_per_atm,demand_fulfillment_pct,cash_out_days,cash_out_rate_pct,avg_closing_cash,cash_utilization_pct
+100,109600,9669523,35749694800.0,33532929300.0,1681693700.0,326183.34671532846,93.79920440607509,1693,1.5447080291970803,770072.5310218978,28.433910602065204

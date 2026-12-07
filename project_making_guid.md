@@ -44,3 +44,16 @@ git push -u origin main
 
 #If you want to remove all files from staging
 git restore --staged .
+
+#Command
+#1. Generate synthetic data
+python main.py generate
+
+#2. Load data into MariaDB
+python main.py etl
+
+#3. Execute EDA
+python main.py eda
+
+#4. Execute all three modules
+python main.py all

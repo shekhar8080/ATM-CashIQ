@@ -1,0 +1,90 @@
+{
+    "project": "ATM-CashIQ",
+    "analysis_start_date": "2023-12-01",
+    "analysis_end_date": "2026-11-30",
+    "business_kpis": {
+        "total_atms": 100,
+        "total_atm_days": 109600,
+        "total_transactions": 9669523,
+        "total_demand": 35749694800.0,
+        "total_withdrawal": 33532929300.0,
+        "total_unmet_demand": 1681693700.0,
+        "avg_daily_demand_per_atm": 326183.34671532846,
+        "demand_fulfillment_pct": 93.79920440607509,
+        "cash_out_days": 1693,
+        "cash_out_rate_pct": 1.5447080291970803,
+        "avg_closing_cash": 770072.5310218978,
+        "cash_utilization_pct": 28.433910602065204
+    },
+    "outlier_count": 2718,
+    "outlier_pct": 2.47992700729927,
+    "event_impact": [
+        {
+            "event": "is_salary_day",
+            "status": "Completed",
+            "paired_atms": 100,
+            "normal_avg_demand": 294034.58712121216,
+            "event_avg_demand": 409939.32565789466,
+            "demand_uplift_pct": 39.41874310483827,
+            "mean_difference": 115904.73853668262,
+            "t_statistic": 27.35503263295563,
+            "p_value": 5.964794417732988e-48,
+            "significant_at_5_pct_unadjusted": true
+        },
+        {
+            "event": "is_festival",
+            "status": "Completed",
+            "paired_atms": 100,
+            "normal_avg_demand": 322988.0150093808,
+            "event_avg_demand": 439724.1333333333,
+            "demand_uplift_pct": 36.14255418132527,
+            "mean_difference": 116736.11832395244,
+            "t_statistic": 24.887523804552934,
+            "p_value": 2.1314849448589963e-44,
+            "significant_at_5_pct_unadjusted": true
+        },
+        {
+            "event": "is_weekend",
+            "status": "Completed",
+            "paired_atms": 100,
+            "normal_avg_demand": 322598.368286445,
+            "event_avg_demand": 335111.54140127386,
+            "demand_uplift_pct": 3.878870553901268,
+            "mean_difference": 12513.173114828873,
+            "t_statistic": 1.671978645103317,
+            "p_value": 0.09768638514401211,
+            "significant_at_5_pct_unadjusted": false
+        },
+        {
+            "event": "is_holiday",
+            "status": "Completed",
+            "paired_atms": 100,
+            "normal_avg_demand": 323482.3657587549,
+            "event_avg_demand": 367015.8235294117,
+            "demand_uplift_pct": 13.457752996379089,
+            "mean_difference": 43533.457770656896,
+            "t_statistic": 23.417864197184773,
+            "p_value": 3.709413167153313e-42,
+            "significant_at_5_pct_unadjusted": true
+        }
+    ],
+    "stationarity_test": {
+        "adf_statistic": -4.594039643858192,
+        "p_value": 0.00013247685760339213,
+        "used_lags": 22,
+        "observations": 1073,
+        "critical_values": {
+            "1%": -3.436459052172655,
+            "5%": -2.864237372528562,
+            "10%": -2.568206176974609
+        },
+        "reject_unit_root_at_5_pct": true
+    },
+    "atm_segments": {
+        "High Demand - High Utilization": 37,
+        "Low Demand - Low Utilization": 37,
+        "High Demand - Low Utilization": 13,
+        "Low Demand - High Utilization": 13
+    },
+    "execution_time_seconds": 11.41
+}
