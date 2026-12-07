@@ -1,0 +1,16 @@
+{
+    "selected_model": "B06",
+    "selected_feature": "ewm_7",
+    "selection_metric": "wape",
+    "forecast_mode": "one_day_ahead_with_observed_history",
+    "validation_records": 9200,
+    "test_evaluated": false,
+    "validation_metrics": {
+        "model_id": "B06",
+        "feature": "ewm_7",
+        "mae": 77315.36244633618,
+        "rmse": 105874.84864467048,
+        "wape": 24.360182847480264,
+        "bias_pct": -0.5810001077004971
+    }
+}
