@@ -24,3 +24,4 @@ loguru
 pytest
 holidays
 statsmodels
+pyarrow
