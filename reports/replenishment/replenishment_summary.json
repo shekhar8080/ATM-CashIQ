@@ -1,0 +1,10 @@
+{
+  "records": 700,
+  "budget": 30000000.0,
+  "emergency_enabled": true,
+  "database_status": "loaded",
+  "total_refill": 30000000.0,
+  "predicted_unmet": 217809268.77999997,
+  "refill_cost": 105567.0,
+  "visits": 46
+}

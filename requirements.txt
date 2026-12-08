@@ -10,7 +10,7 @@ scikit-learn
 xgboost
 lightgbm
 scipy
-pulp
+pulp==3.3.0
 matplotlib
 seaborn
 plotly
