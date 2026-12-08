@@ -1,0 +1,18 @@
+{
+  "model": "LightGBM",
+  "model_id": 1,
+  "model_version": "1.0.0",
+  "forecast_run_date": "2026-11-30",
+  "forecast_records": 700,
+  "calibration_records": 9100,
+  "test_records": 9100,
+  "nominal_interval_pct": 90,
+  "test_coverage_pct": 86.20879120879121,
+  "test_metrics": {
+    "mae": 69553.74190722393,
+    "rmse": 97432.87171439907,
+    "wape": 18.518109334767146,
+    "bias_pct": -1.9456215367311962
+  },
+  "database_status": "loaded"
+}
