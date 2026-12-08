@@ -16,7 +16,12 @@ class NativeCategories(BaseEstimator, TransformerMixin):
     def transform(self, X):
         out = X[FEATURE_COLUMNS].copy()
         for c, categories in self.categories_.items():
-            out[c] = pd.Categorical(out[c], categories=categories)
+            values = out[c].where(out[c].isin(categories))
+
+            out[c] = pd.Categorical(
+                values,
+                categories=categories
+            )
         return out
 
 

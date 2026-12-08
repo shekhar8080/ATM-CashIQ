@@ -1,0 +1,61 @@
+{
+  "selected_model": "LightGBM",
+  "selection_basis": "validation_wape_then_mae",
+  "forecast_mode": "one_day_ahead_with_observed_history",
+  "test_records": 9100,
+  "validation_metrics": {
+    "EMA 7": {
+      "mae": 77315.36244633618,
+      "rmse": 105874.84864467048,
+      "wape": 24.360182847480264,
+      "bias_pct": -0.5810001077004971
+    },
+    "XGBoost": {
+      "mae": 60876.2899889606,
+      "rmse": 84386.79933526227,
+      "wape": 19.180632519657635,
+      "bias_pct": -0.8396474175912965
+    },
+    "LightGBM": {
+      "mae": 60385.7400913054,
+      "rmse": 83771.62304309892,
+      "wape": 19.026072224981558,
+      "bias_pct": -1.0197354557808804
+    }
+  },
+  "test_metrics": {
+    "EMA 7": {
+      "mae": 91897.89705305285,
+      "rmse": 125260.49813145475,
+      "wape": 24.467056100785573,
+      "bias_pct": -0.42056501188982315,
+      "records": 9100,
+      "underforecast_pct": 46.25274725274725,
+      "mean_shortfall": 46738.766476171906
+    },
+    "LightGBM": {
+      "mae": 69593.79493174113,
+      "rmse": 97438.85590789346,
+      "wape": 18.52877312174481,
+      "bias_pct": -2.0041721433324833,
+      "records": 9100,
+      "underforecast_pct": 48.065934065934066,
+      "mean_shortfall": 38560.71777481757
+    },
+    "XGBoost": {
+      "mae": 70378.45311555632,
+      "rmse": 97777.75316142851,
+      "wape": 18.737681882652183,
+      "bias_pct": -0.5019553858147834,
+      "records": 9100,
+      "underforecast_pct": 45.53846153846154,
+      "mean_shortfall": 36131.895021462915
+    }
+  },
+  "test_evaluated": true,
+  "test_start": "2026-09-01",
+  "test_end": "2026-11-30",
+  "test_best_model": "LightGBM",
+  "registry_status": "registered",
+  "model_id": 1
+}

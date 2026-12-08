@@ -86,5 +86,5 @@
   "relative_wape_improvement_pct": 21.896841480606753,
   "lightgbm_version": "4.7.0",
   "sklearn_version": "1.9.1",
-  "execution_seconds": 18.71
+  "execution_seconds": 17.83
 }
