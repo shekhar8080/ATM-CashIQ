@@ -78,5 +78,5 @@
   "relative_wape_improvement_pct": 21.262362274749442,
   "xgboost_version": "3.4.1",
   "sklearn_version": "1.9.1",
-  "execution_seconds": 41.7
+  "execution_seconds": 39.17
 }
