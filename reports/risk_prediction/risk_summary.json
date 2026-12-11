@@ -1,0 +1,19 @@
+{
+  "atms": 100,
+  "daily_records": 700,
+  "simulations": 10000,
+  "calibration_records": 9100,
+  "mean_probability_before": 0.9992269999999999,
+  "mean_probability_after": 0.97792,
+  "expected_unmet_before": 249647598.05976546,
+  "expected_unmet_after": 220414705.32890397,
+  "risk_counts": {
+    "Critical": 98,
+    "High": 2
+  },
+  "budget": 30000000.0,
+  "emergency_enabled": true,
+  "database_status": "loaded",
+  "calibration": "ATM-specific validation seven-day blocks",
+  "independent_risk_evaluation": "pending"
+}
