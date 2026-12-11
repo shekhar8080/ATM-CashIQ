@@ -1,0 +1,3 @@
+def metrics(frame, rate=.07):
+    demand=float(frame.demand.sum()); unmet=float(frame.unmet.sum())
+    return dict(atm_days=len(frame),demand=demand,unmet=unmet,fulfillment_pct=100*(1-unmet/demand) if demand else None,shortage_days=int((frame.unmet>0).sum()),average_closing_cash_per_atm=float(frame.closing_cash.mean()),average_network_closing_cash=float(frame.groupby('date').closing_cash.sum().mean()),refill=float(frame.refill.sum()),visits=int(frame.visits.sum()),emergency_visits=int(frame.emergency_visits.sum()),refill_cost=float(frame.refill_cost.sum()),opportunity_cost=float(frame.closing_cash.sum()*rate/365),cash_utilization_pct=100*float(frame.served.sum())/float((frame.opening_cash+frame.refill).sum()) if (frame.opening_cash+frame.refill).sum() else None)

@@ -1,0 +1,2 @@
+scenario,budget,atm_days,demand,unmet,fulfillment_pct,shortage_days,average_closing_cash_per_atm,average_network_closing_cash,refill,visits,emergency_visits,refill_cost,opportunity_cost,cash_utilization_pct
+historical,0.0,9100,3417946400.0,230851600.0,93.24589759511734,955,695290.4505494506,69529045.05494505,3180399500.0,3462,429,9325157.0,1213424.704109589,33.498161739260276

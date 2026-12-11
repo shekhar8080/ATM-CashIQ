@@ -73,8 +73,19 @@ def solve_plan(atms, demand, budget, emergency=False):
             if not optimal:
                 raise RuntimeError(f'Solver stage {j}: {p.LpStatus[status]} / {m.sol_status}')
             objective_value = float(p.value(obj) or 0)
-            m += obj <= objective_value + .01 / SCALE
-            logger.success('Stage {} optimal | Objective: {:.6f}', j, objective_value)
+
+            # Allow small numerical differences between solver stages.
+            objective_tolerance_rupees = 1.0
+            objective_tolerance = objective_tolerance_rupees / SCALE
+
+            m += obj <= objective_value + objective_tolerance
+
+            logger.success(
+                "Stage {} optimal | Objective: {:.6f} | Tolerance: INR {:.2f}",
+                j,
+                objective_value,
+                objective_tolerance_rupees
+            )
         elif optimal:
             logger.success('Stage {} solution accepted at configured 1% relative gap; exact optimality not guaranteed', j)
         elif feasible:
