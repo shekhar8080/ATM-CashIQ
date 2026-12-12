@@ -1,0 +1,36 @@
+name,expected,actual,status,elapsed_ms
+active model,1,1,PASS,0.63
+active LightGBM,1,1,PASS,0.92
+active ATMs,100,100,PASS,1.05
+historical transactions,109600,109600,PASS,45.59
+historical balances,109600,109600,PASS,43.82
+history cutoff,2026-11-30,2026-11-30,PASS,0.94
+cash balance equation,0,0,PASS,95.61
+transaction reconciliation,0,0,PASS,681.17
+forecast count,700,700,PASS,3.44
+forecast ATM coverage,100,100,PASS,1.98
+forecast bounds and dates,0,0,PASS,2.01
+forecast duplicate horizons,0,0,PASS,1.83
+recommendation count,100,100,PASS,1.48
+recommendation capacity,0,0,PASS,1.36
+plan count,700,700,PASS,2.52
+plan budget,0,0,PASS,0.88
+plan cash constraints,0,0,PASS,2.15
+plan continuity,0,0,PASS,5.49
+risk count,100,100,PASS,2.33
+daily risk count,700,700,PASS,1.77
+risk probability,0,0,PASS,1.19
+daily risk probability,0,0,PASS,2.74
+latest pipeline status,Success,Success,PASS,1.01
+API health,connected,connected,PASS,117.23
+API /atms,100,100,PASS,36.14
+API /models,1,1,PASS,27.22
+API /forecasts,700,700,PASS,43.4
+API /recommendations,100,100,PASS,25.09
+API /replenishment,700,700,PASS,39.64
+API /risk,100,100,PASS,26.95
+API /risk/daily,700,700,PASS,29.12
+API invalid limit,422,422,PASS,4.15
+API missing scenario,422,422,PASS,14.95
+API missing ATM,404,404,PASS,16.98
+API dashboard count,100,100,PASS,18.0

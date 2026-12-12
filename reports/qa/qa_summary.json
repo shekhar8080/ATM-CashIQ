@@ -1,0 +1,259 @@
+{
+  "timestamp": "2026-12-12T09:08:31.060825+00:00",
+  "scenario": {
+    "d": "2026-11-30",
+    "b": "30000000",
+    "e": 1,
+    "m": 1
+  },
+  "checks": 35,
+  "passed": 35,
+  "failed": 0,
+  "results": [
+    {
+      "name": "active model",
+      "expected": 1,
+      "actual": 1,
+      "status": "PASS",
+      "elapsed_ms": 0.63
+    },
+    {
+      "name": "active LightGBM",
+      "expected": 1,
+      "actual": 1,
+      "status": "PASS",
+      "elapsed_ms": 0.92
+    },
+    {
+      "name": "active ATMs",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS",
+      "elapsed_ms": 1.05
+    },
+    {
+      "name": "historical transactions",
+      "expected": 109600,
+      "actual": 109600,
+      "status": "PASS",
+      "elapsed_ms": 45.59
+    },
+    {
+      "name": "historical balances",
+      "expected": 109600,
+      "actual": 109600,
+      "status": "PASS",
+      "elapsed_ms": 43.82
+    },
+    {
+      "name": "history cutoff",
+      "expected": "2026-11-30",
+      "actual": "2026-11-30",
+      "status": "PASS",
+      "elapsed_ms": 0.94
+    },
+    {
+      "name": "cash balance equation",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 95.61
+    },
+    {
+      "name": "transaction reconciliation",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 681.17
+    },
+    {
+      "name": "forecast count",
+      "expected": 700,
+      "actual": 700,
+      "status": "PASS",
+      "elapsed_ms": 3.44
+    },
+    {
+      "name": "forecast ATM coverage",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS",
+      "elapsed_ms": 1.98
+    },
+    {
+      "name": "forecast bounds and dates",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 2.01
+    },
+    {
+      "name": "forecast duplicate horizons",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 1.83
+    },
+    {
+      "name": "recommendation count",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS",
+      "elapsed_ms": 1.48
+    },
+    {
+      "name": "recommendation capacity",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 1.36
+    },
+    {
+      "name": "plan count",
+      "expected": 700,
+      "actual": 700,
+      "status": "PASS",
+      "elapsed_ms": 2.52
+    },
+    {
+      "name": "plan budget",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 0.88
+    },
+    {
+      "name": "plan cash constraints",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 2.15
+    },
+    {
+      "name": "plan continuity",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 5.49
+    },
+    {
+      "name": "risk count",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS",
+      "elapsed_ms": 2.33
+    },
+    {
+      "name": "daily risk count",
+      "expected": 700,
+      "actual": 700,
+      "status": "PASS",
+      "elapsed_ms": 1.77
+    },
+    {
+      "name": "risk probability",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 1.19
+    },
+    {
+      "name": "daily risk probability",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS",
+      "elapsed_ms": 2.74
+    },
+    {
+      "name": "latest pipeline status",
+      "expected": "Success",
+      "actual": "Success",
+      "status": "PASS",
+      "elapsed_ms": 1.01
+    },
+    {
+      "name": "API health",
+      "expected": "connected",
+      "actual": "connected",
+      "status": "PASS",
+      "elapsed_ms": 117.23
+    },
+    {
+      "name": "API /atms",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS",
+      "elapsed_ms": 36.14
+    },
+    {
+      "name": "API /models",
+      "expected": 1,
+      "actual": 1,
+      "status": "PASS",
+      "elapsed_ms": 27.22
+    },
+    {
+      "name": "API /forecasts",
+      "expected": 700,
+      "actual": 700,
+      "status": "PASS",
+      "elapsed_ms": 43.4
+    },
+    {
+      "name": "API /recommendations",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS",
+      "elapsed_ms": 25.09
+    },
+    {
+      "name": "API /replenishment",
+      "expected": 700,
+      "actual": 700,
+      "status": "PASS",
+      "elapsed_ms": 39.64
+    },
+    {
+      "name": "API /risk",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS",
+      "elapsed_ms": 26.95
+    },
+    {
+      "name": "API /risk/daily",
+      "expected": 700,
+      "actual": 700,
+      "status": "PASS",
+      "elapsed_ms": 29.12
+    },
+    {
+      "name": "API invalid limit",
+      "expected": 422,
+      "actual": 422,
+      "status": "PASS",
+      "elapsed_ms": 4.15
+    },
+    {
+      "name": "API missing scenario",
+      "expected": 422,
+      "actual": 422,
+      "status": "PASS",
+      "elapsed_ms": 14.95
+    },
+    {
+      "name": "API missing ATM",
+      "expected": 404,
+      "actual": 404,
+      "status": "PASS",
+      "elapsed_ms": 16.98
+    },
+    {
+      "name": "API dashboard count",
+      "expected": 100,
+      "actual": 100,
+      "status": "PASS",
+      "elapsed_ms": 18.0
+    }
+  ]
+}
