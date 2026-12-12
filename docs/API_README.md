@@ -1,0 +1,6 @@
+# ATM-CashIQ Day 16
+Extract into project root. Existing settings, logging and database connection are reused. Install `python -m pip install httpx` and run `python -m pytest tests/test_api.py -v`. Start `python -m uvicorn src.api.main:app --host 127.0.0.1 --port 8000 --reload`. Open `/docs`.
+
+All routes are GET under `/api/v1`. List responses contain items, returned, limit, offset. Default limit 100, maximum 1000. Use explicit model_id and forecast_run_date for forecasts/recommendations; risk, replenishment and dashboard require model_id, plan_date, budget and accept emergency_enabled (default true). Example: `/api/v1/risk?model_id=1&plan_date=2026-11-30&budget=30000000&emergency_enabled=true`. Simulation metrics_json is decoded into an object. Monetary values in INR; risk probabilities 0–1. Empty results are not evidence of zero risk. No training or optimization occurs on requests.
+
+Local prototype only: no authentication, no production deployment configuration. Tests use a fake repository and SQLite for bound parameter verification; live MariaDB testing required. Existing database schema and historical scenario results must be present. List row fields are flexible dictionaries, not strict per-table response models.
