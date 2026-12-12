@@ -4,9 +4,9 @@
   "simulations": 10000,
   "calibration_records": 9100,
   "mean_probability_before": 0.9992269999999999,
-  "mean_probability_after": 0.97792,
+  "mean_probability_after": 0.9725870000000001,
   "expected_unmet_before": 249647598.05976546,
-  "expected_unmet_after": 220414705.32890397,
+  "expected_unmet_after": 220470497.62532744,
   "risk_counts": {
     "Critical": 98,
     "High": 2
