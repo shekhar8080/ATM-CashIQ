@@ -25,3 +25,4 @@ holidays
 statsmodels
 pyarrow
 httpx2==2.18.1
+requests
